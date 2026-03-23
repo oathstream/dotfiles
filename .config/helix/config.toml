@@ -1,0 +1,20 @@
+theme = "tokyonight_moon"
+
+[editor]
+gutters = ["diff", "diagnostics", "line-numbers", "spacer"]
+line-number = "relative"
+mouse = false
+end-of-line-diagnostics = "hint"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.inline-diagnostics]
+cursor-line = "hint"
+other-lines = "disable"
+
